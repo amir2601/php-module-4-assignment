@@ -27,7 +27,7 @@ class VehicleManager extends VehicleBase implements VehicleActions {
     public function deleteVehicle($id) {
         $vehicles = $this -> readFile();
         unset($vehicles[$id]);
-        $this -> writeFile($vehicles);
+        $this -> writeFile(array_values($vehicles));
     }
 
     public function getVehicles() {

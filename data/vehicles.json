@@ -1,8 +1,20 @@
-{
-    "1": {
-        "name": "Tesla",
+[
+    {
+        "name": "BMW",
+        "type": "SUV",
+        "price": "120",
+        "image": "https:\/\/www.bmw-special-sales.com\/content\/dam\/bmw\/marketBMWCOM\/bmw-special-sales_com\/common\/protection\/7-protection\/bmw-css-7-series-protection-ms-new-standard.jpg"
+    },
+    {
+        "name": "Mercedes",
         "type": "Sedan",
-        "price": "100000",
+        "price": "60",
         "image": "https:\/\/images.prismic.io\/carwow\/aFWQj3fc4bHWilGC_byd-seal.jpg?auto=format&cs=tinysrgb&fit=max&q=60"
+    },
+    {
+        "name": "Toyota Supra",
+        "type": "Sports",
+        "price": "85000",
+        "image": "https:\/\/encrypted-tbn0.gstatic.com\/images?q=tbn:ANd9GcQlWQaWia6su2k6VpLiK94TYPvf3Wylpf13Fw&s"
     }
-}
+]

@@ -25,6 +25,7 @@ $vehicles = $vehicleManager -> getVehicles();
                         <p class="card-text">Price: $<?= $vehicle['price'] ?> </p>
                         <a href="./views/edit.php?id=<?= $id ?>" class="btn btn-primary">Edit</a>
                         <a href="./views/delete.php?id=<?= $id ?>" class="btn btn-danger">Delete</a>
+                        <a href="./views/view.php?id=<?= $id ?>" class="btn btn-secondary">View</a>
                     </div>
                 </div>
             </div>
